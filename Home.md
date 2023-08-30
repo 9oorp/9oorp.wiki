@@ -4,6 +4,5 @@
 
 [api 명세서](https://docs.google.com/spreadsheets/d/1ZIYGTutJkEwTrDoVPlxWfPET4CxPWKXPgkqOyYaCX7c/edit#gid=0)
 
-erd 설계
 
-https://www.erdcloud.com/d/ksNQtS79K3DxhW8Lg
+[erd 설계](https://www.erdcloud.com/d/ksNQtS79K3DxhW8Lg)
